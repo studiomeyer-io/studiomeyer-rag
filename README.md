@@ -47,6 +47,8 @@ With write access, try the [two-version example](examples/README.md). It uses a 
 
 > Find the return deadline in the latest lending policy. Quote the sentence and give me its document title, revision and PDF page if available. If the evidence is incomplete, tell me what is missing.
 
+Copy the full case ID from the source when you have one. For prices, include the currency. A figure in euros does not establish a price in US dollars. If `evidence.status` is `no_evidence`, say that the returned passages lack a supporting value. With `partial`, name what is missing. For `candidates`, open the passage with `fetch` and check who or what the figure refers to.
+
 The assistant calls `search` to find candidates and `fetch` with a `passageId` to check the original text. When comparing revisions, it can set `includeHistory` to `true`. For PDFs, page numbers refer to the physical pages in the file. The number printed on the sheet can differ.
 
 ## What the connector can do
@@ -105,7 +107,9 @@ How often do the first five results contain **every passage** needed to answer a
 
 All five methods returned unrelated passages for the eight questions without an answer. These figures measure retrieval on that test set. Check the original before quoting a result.
 
-- [Read edition 1.6 on GitHub](whitepaper/whitepaper-1.6-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.6/StudioMeyer-Dokumentenarchiv-Whitepaper-1.6.pdf)
+Edition 1.7 also compares two releases on the same ten stored full-text hits per question. Version 0.5.3 found all the required passages in the first five for 131 of 272 answerable questions. Version 0.5.4 did so for 143. The team used these examples during development. Four of 88 unanswered questions still received no warning. The downloadable dataset covers the earlier studies.
+
+- [Read edition 1.7 on GitHub](whitepaper/whitepaper-1.7-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.7/StudioMeyer-Dokumentenarchiv-Whitepaper-1.7.pdf)
 - [Latest PDF](https://studiomeyer.io/whitepapers/rag.pdf) · [Markdown](https://studiomeyer.io/whitepapers/rag.md) · [Test data](https://studiomeyer.io/whitepapers/rag.zip) · [SHA-256](https://studiomeyer.io/whitepapers/rag.zip.sha256)
 
 ## About this repository

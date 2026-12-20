@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "StudioMeyer RAG",
-  "serverVersion": "0.5.3",
+  "serverVersion": "0.5.4",
   "registryName": "io.studiomeyer/rag",
   "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
   "website": "https://studiomeyer.io/en/services/rag",
@@ -73,9 +73,9 @@
     }
   ],
   "whitepaper": {
-    "edition": "1.6",
+    "edition": "1.7",
     "date": "2026-12-20",
-    "markdownSha256": "8ed27ff0516d69fd4d5d4946ddf75ba141502928c29e8855eb28d96539515355",
-    "pdfSha256": "814fe3dd67a0692c677285076555d7727b7ef2ff630faad275381fa7d98aac66"
+    "markdownSha256": "26347318743780be4403e2598480ddffc0c0ef2cbc8b426754f276fb8722543f",
+    "pdfSha256": "afb28d0e1fdafbc6e171e38e5c6eae0899ea39c92c85c4609da2d363b245c159"
   }
 }

@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## 0.5.4 (2026-12-20)
+
+- Local search can bring a passage with a matching word fragment into the first five results from the same document revision. No extra model call is needed.
+- A full case ID helps distinguish similar references. Check the original when a price or port number is missing or belongs to another service.
+- [Whitepaper 1.7](whitepaper/whitepaper-1.7-de.md) reports the offline comparison on page 12 and separates it from the earlier studies.
+
 ## Whitepaper 1.6 (2026-12-20)
 
 - [Compare two versions of a library policy](examples/README.md) using the same exercise as the [German whitepaper](whitepaper/whitepaper-1.6-de.md).
