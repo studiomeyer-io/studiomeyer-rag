@@ -73,9 +73,9 @@
     }
   ],
   "whitepaper": {
-    "edition": "1.5",
+    "edition": "1.6",
     "date": "2026-12-20",
-    "markdownSha256": "692a53fe1950b9290aae8bc5a97b6fd361fd52e64d917e41855459897268eca1",
-    "pdfSha256": "1e3488717d32ba6ed837c4c3d8f85fea3d063c6283de6dbfd2589baa85d0250c"
+    "markdownSha256": "8ed27ff0516d69fd4d5d4946ddf75ba141502928c29e8855eb28d96539515355",
+    "pdfSha256": "814fe3dd67a0692c677285076555d7727b7ef2ff630faad275381fa7d98aac66"
   }
 }

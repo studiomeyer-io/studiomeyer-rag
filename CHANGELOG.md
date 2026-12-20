@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## Whitepaper 1.6 (2026-12-20)
+
+- [Compare two versions of a library policy](examples/README.md) using the same exercise as the [German whitepaper](whitepaper/whitepaper-1.6-de.md).
+- Check a PDF against its original file hash and follow a citation to the physical page. The new examples cover PNG, JPEG and WebP text recognition.
+- The measurement tables and data package are unchanged. The hosted connector remains at 0.5.3.
+
 ## 0.5.3 (2026-12-20)
 
 First public edition of the connector documentation, matching the hosted archive.
