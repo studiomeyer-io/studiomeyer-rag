@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## 0.5.5 (2026-12-20)
+
+- Local search can bring forward a passage from the same revision when it contains the kind of value requested, such as a duration or a count.
+- A total may leave a question about a subset unanswered. The connector can flag these partial matches and still return the source.
+- [Whitepaper 1.8](whitepaper/whitepaper-1.8-de.md) compares three releases on the same recorded inputs. See page 12 for results and limitations.
+
 ## 0.5.4 (2026-12-20)
 
 - Local search can bring a passage with a matching word fragment into the first five results from the same document revision. No extra model call is needed.
