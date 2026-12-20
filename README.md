@@ -105,7 +105,7 @@ How often do the first five results contain **every passage** needed to answer a
 
 All five methods returned unrelated passages for the eight questions without an answer. These figures measure retrieval on that test set. Check the original before quoting a result.
 
-- [Read edition 1.6 on GitHub](whitepaper/whitepaper-1.6-de.md) · [PDF of this edition](https://studiomeyer.io/docs/dokumentenarchiv/StudioMeyer-Dokumentenarchiv-Whitepaper-1.6.pdf)
+- [Read edition 1.6 on GitHub](whitepaper/whitepaper-1.6-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.6/StudioMeyer-Dokumentenarchiv-Whitepaper-1.6.pdf)
 - [Latest PDF](https://studiomeyer.io/whitepapers/rag.pdf) · [Markdown](https://studiomeyer.io/whitepapers/rag.md) · [Test data](https://studiomeyer.io/whitepapers/rag.zip) · [SHA-256](https://studiomeyer.io/whitepapers/rag.zip.sha256)
 
 ## About this repository
