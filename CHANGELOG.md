@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## 0.5.7 (2026-12-20)
+
+- Search can look for additional sections in up to two retrieved revisions. The extra lookup runs locally, including after hybrid search.
+- Comparison warnings now account for the requested property, matching source and time frame. Check each original before citing it.
+- [Whitepaper 1.10](whitepaper/whitepaper-1.10-de.md) reports passage coverage and warnings on page 12.
+
 ## 0.5.6 (2026-12-20)
 
 - Local search can bring together sections about the same property when comparing two documents or two versions.

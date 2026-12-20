@@ -109,9 +109,11 @@ How often do the first five results contain **every passage** needed to answer a
 
 All five methods returned unrelated passages for the eight questions without an answer. These figures measure retrieval on that test set. Check the original before quoting a result.
 
-Edition 1.9 compares 0.5.5 and 0.5.6 on 360 known development questions. In a reconstruction of local search with up to 30 candidates, the first five results contained every required passage for 212 of 272 answerable questions, up from 191. Replaying only the ten stored hits gave 157, up from 152. All 88 questions without a supporting answer triggered a warning. These counts measure passage selection. The data download covers the earlier studies.
+Edition 1.10 measures local search on 360 known synthetic questions. At the default limit of eight, the reconstructed search returned all required passages for 262 of 272 answerable questions, up from 223. The archive warned on all 88 questions lacking a complete answer. It also warned on 67 complete results. Page 12 explains the limits of these measurements.
 
-- [Read edition 1.9 on GitHub](whitepaper/whitepaper-1.9-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.9/StudioMeyer-Dokumentenarchiv-Whitepaper-1.9.pdf)
+For comparisons, check the requested property in both originals. A payment deadline cannot establish delivery time. With at least five results requested, search can check up to two retrieved revisions locally for a missing section. This step makes no additional model call.
+
+- [Read edition 1.10 on GitHub](whitepaper/whitepaper-1.10-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.10/StudioMeyer-Dokumentenarchiv-Whitepaper-1.10.pdf)
 - [Latest PDF](https://studiomeyer.io/whitepapers/rag.pdf) · [Markdown](https://studiomeyer.io/whitepapers/rag.md) · [Test data](https://studiomeyer.io/whitepapers/rag.zip) · [SHA-256](https://studiomeyer.io/whitepapers/rag.zip.sha256)
 
 ## About this repository
