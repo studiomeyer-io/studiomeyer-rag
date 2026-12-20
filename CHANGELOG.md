@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## 0.5.6 (2026-12-20)
+
+- Local search can bring together sections about the same property when comparing two documents or two versions.
+- The evidence check can flag a stock count when the question asks how much fits at once. Check the original before quoting a number.
+- [Whitepaper 1.9](whitepaper/whitepaper-1.9-de.md) reports both the recorded and reconstructed full-text comparisons on page 12.
+
 ## 0.5.5 (2026-12-20)
 
 - Local search can bring forward a passage from the same revision when it contains the kind of value requested, such as a duration or a count.

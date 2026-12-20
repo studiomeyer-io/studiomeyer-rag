@@ -101,7 +101,7 @@ How often do the first five results contain **every passage** needed to answer a
 
 All five methods returned unrelated passages for the eight questions without an answer. These figures measure retrieval on that test set. Check the original before quoting a result.
 
-Edition {{paperEdition}} compares three releases on the same ten stored full-text hits per question. The first five hits contained all required passages for 131 of 272 answerable questions in 0.5.3, 143 in 0.5.4 and 152 in 0.5.5. The latest release kept all 143 earlier successes. It warned on all 88 questions without a supporting answer. These examples were used during development. The downloadable dataset covers the earlier studies.
+Edition {{paperEdition}} compares 0.5.5 and 0.5.6 on 360 known development questions. In a reconstruction of local search with up to 30 candidates, the first five results contained every required passage for 212 of 272 answerable questions, up from 191. Replaying only the ten stored hits gave 157, up from 152. All 88 questions without a supporting answer triggered a warning. These counts measure passage selection. The data download covers the earlier studies.
 
 - [Read edition {{paperEdition}} on GitHub]({{paperPath}}) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-{{paperEdition}}/StudioMeyer-Dokumentenarchiv-Whitepaper-{{paperEdition}}.pdf)
 - [Latest PDF](https://studiomeyer.io/whitepapers/rag.pdf) · [Markdown](https://studiomeyer.io/whitepapers/rag.md) · [Test data](https://studiomeyer.io/whitepapers/rag.zip) · [SHA-256](https://studiomeyer.io/whitepapers/rag.zip.sha256)
