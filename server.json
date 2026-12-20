@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.studiomeyer/rag",
+  "title": "StudioMeyer RAG",
+  "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
+  "version": "0.5.3",
+  "websiteUrl": "https://studiomeyer.io/en/services/rag",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rag.studiomeyer.io/mcp"
+    }
+  ]
+}

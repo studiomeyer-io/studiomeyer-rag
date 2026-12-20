@@ -1,0 +1,14 @@
+# Local editor settings and credentials
+.env
+.env.*
+*.key
+*.pem
+*.log
+.mcp.json
+.mcpregistry_*
+.claude/
+.codex/
+.cursor/
+.vscode/
+node_modules/
+.DS_Store

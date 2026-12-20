@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "name": "StudioMeyer RAG",
+  "serverVersion": "0.5.3",
+  "registryName": "io.studiomeyer/rag",
+  "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
+  "website": "https://studiomeyer.io/en/services/rag",
+  "repository": "https://github.com/studiomeyer-io/studiomeyer-rag",
+  "connection": {
+    "protocol": "MCP",
+    "transport": "streamable-http",
+    "endpoint": "https://rag.studiomeyer.io/mcp",
+    "authentication": "OAuth with PKCE (S256)",
+    "guide": "https://rag.studiomeyer.io/docs"
+  },
+  "tools": {
+    "documents:read": [
+      "rag_guide",
+      "search",
+      "fetch",
+      "status",
+      "list_documents",
+      "outline",
+      "upload_status",
+      "list_uploads",
+      "document_pages",
+      "workspace_usage"
+    ],
+    "documents:write": [
+      "save_report",
+      "revise_report",
+      "archive_document",
+      "cancel_ocr",
+      "request_ocr"
+    ],
+    "uploads:write": [
+      "begin_upload",
+      "complete_upload",
+      "abort_upload"
+    ]
+  },
+  "additionalRequirements": {
+    "uploads:write": [
+      "documents:write"
+    ]
+  },
+  "currency": "EUR",
+  "billingInterval": "month",
+  "plans": [
+    {
+      "name": "Free",
+      "monthlyEur": 0,
+      "activeDocuments": 10,
+      "pdfOcr": false,
+      "optionalSemanticSearch": false,
+      "sharedArchive": false
+    },
+    {
+      "name": "Pro",
+      "monthlyEur": 9,
+      "activeDocuments": 1500,
+      "pdfOcr": true,
+      "optionalSemanticSearch": true,
+      "sharedArchive": false
+    },
+    {
+      "name": "Team",
+      "monthlyEur": 19,
+      "activeDocuments": 1500,
+      "pdfOcr": true,
+      "optionalSemanticSearch": true,
+      "sharedArchive": true
+    }
+  ],
+  "whitepaper": {
+    "edition": "1.5",
+    "date": "2026-12-20",
+    "markdownSha256": "692a53fe1950b9290aae8bc5a97b6fd361fd52e64d917e41855459897268eca1",
+    "pdfSha256": "1e3488717d32ba6ed837c4c3d8f85fea3d063c6283de6dbfd2589baa85d0250c"
+  }
+}
