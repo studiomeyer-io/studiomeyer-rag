@@ -81,6 +81,10 @@ Your role, the permissions you grant and the plan determine which tools appear. 
 
 ## What happens to your documents
 
+New Free, Pro and Team archives share one service and one PostgreSQL database. PostgreSQL enforces Row Level Security to keep each archive’s rows separate. Each archive has its own keys and its own folder for originals. Consent, search services and usage limits apply separately to each archive.
+
+Existing dedicated installations stay in place. With Custom, a company gets its own container, database and storage. StudioMeyer and the company agree on the hosting location. All installations use the same codebase.
+
 Full-text search and text recognition run on the archive server. In Pro and Team, an archive owner can enable semantic search in [StudioMeyer RAG](https://rag.studiomeyer.io/) under **Suchdienste verwalten**. The chat model you use does not change this setting.
 
 - **Semantic search** sends document text and queries through OpenRouter to DeepInfra to compute Qwen embeddings.
@@ -101,7 +105,9 @@ How often do the first five results contain **every passage** needed to answer a
 
 All five methods returned unrelated passages for the eight questions without an answer. These figures measure retrieval on that test set. Check the original before quoting a result.
 
-Edition {{paperEdition}} measures local search on 360 known synthetic questions. At the default limit of eight, the reconstructed search returned all required passages for 262 of 272 answerable questions, up from 223. The archive warned on all 88 questions lacking a complete answer. It also warned on 67 complete results. Page 12 explains the limits of these measurements.
+Page 4 of edition {{paperEdition}} explains how the service keeps archives separate. The search methods and measurements are unchanged from edition 1.10.
+
+Page 12 compares versions 0.5.6 and 0.5.7 on 360 known synthetic questions. At the default limit of eight, the reconstructed search returned all required passages for 262 of 272 answerable questions, up from 223. The archive warned on all 88 questions lacking a complete answer. It also warned on 67 complete results.
 
 For comparisons, check the requested property in both originals. A payment deadline cannot establish delivery time. With at least five results requested, search can check up to two retrieved revisions locally for a missing section. This step makes no additional model call.
 
