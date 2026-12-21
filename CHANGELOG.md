@@ -1,5 +1,11 @@
 # StudioMeyer RAG connector
 
+## 0.6.0 (2026-12-21)
+
+- New Free, Pro and Team archives share one service and one PostgreSQL database with enforced Row Level Security. Keys, consent settings, search services and usage limits are separate for each archive. Each archive has its own folder for original files.
+- Existing dedicated installations stay in place. With Custom, a company gets its own container, database and storage at a location agreed with StudioMeyer.
+- [Whitepaper 1.11](whitepaper/whitepaper-1.11-de.md) explains archive separation on page 4. Search methods and measurements are unchanged. Page 12 still compares versions 0.5.6 and 0.5.7.
+
 ## 0.5.7 (2026-12-20)
 
 - Search can look for additional sections in up to two retrieved revisions. The extra lookup runs locally, including after hybrid search.
