@@ -80,6 +80,7 @@ const outputs = new Map([
     title: facts.name,
     description: facts.description,
     version: facts.serverVersion,
+    repository: { url: facts.repository, source: 'github' },
     websiteUrl: facts.website,
     remotes: [{ type: connection.transport, url: endpoint }]
   })],

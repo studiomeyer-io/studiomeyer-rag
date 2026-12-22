@@ -4,6 +4,10 @@
   "title": "StudioMeyer RAG",
   "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
   "version": "0.6.0",
+  "repository": {
+    "url": "https://github.com/studiomeyer-io/studiomeyer-rag",
+    "source": "github"
+  },
   "websiteUrl": "https://studiomeyer.io/en/services/rag",
   "remotes": [
     {
