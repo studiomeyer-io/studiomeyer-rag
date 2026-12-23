@@ -12,6 +12,17 @@ https://rag.studiomeyer.io/mcp
 
 [English](https://studiomeyer.io/en/services/rag) · [Deutsch](https://studiomeyer.io/de/services/rag) · [Español](https://studiomeyer.io/es/services/rag)
 
+## Screenshots
+
+![StudioMeyer RAG overview](assets/screenshots/rag-product-overview.png)
+*Product overview*
+
+![Document to answer workflow](assets/screenshots/rag-document-to-answer-workflow.png)
+*From document to cited answer*
+
+![MCP quick connect](assets/screenshots/rag-mcp-quick-connect.png)
+*Connect via MCP in seconds*
+
 ## Connect
 
 Add the URL above as a remote MCP connector in your AI app. In Claude, open **Settings → Connectors → Add custom connector**. Give it the name **StudioMeyer RAG** and paste the URL.
