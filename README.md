@@ -1,6 +1,6 @@
 # StudioMeyer RAG
 
-[Connect your archive](https://studiomeyer.io/en/services/rag) · [Setup guide in German](https://rag.studiomeyer.io/docs) · [Whitepaper](#whitepaper) · [Examples](examples/README.md)
+[Deutsch](README.de.md) · [Connect your archive](https://studiomeyer.io/en/services/rag) · [Setup guide in German](https://rag.studiomeyer.io/docs) · [Whitepaper](#whitepaper) · [Examples](examples/README.md)
 
 Ask your AI assistant which clause changed between two versions of a contract. StudioMeyer RAG searches your documents and returns the original passages. You can open each passage in the version it came from and check the page in the PDF.
 
@@ -10,7 +10,7 @@ Ask your AI assistant which clause changed between two versions of a contract. S
 https://rag.studiomeyer.io/mcp
 ```
 
-[English](https://studiomeyer.io/en/services/rag) · [Deutsch](https://studiomeyer.io/de/services/rag) · [Español](https://studiomeyer.io/es/services/rag)
+Website: [English](https://studiomeyer.io/en/services/rag) · [Deutsch](https://studiomeyer.io/de/services/rag) · [Español](https://studiomeyer.io/es/services/rag)
 
 ## Screenshots
 
@@ -25,9 +25,13 @@ https://rag.studiomeyer.io/mcp
 
 ## Connect
 
-Add the URL above as a remote MCP connector in your AI app. In Claude, open **Settings → Connectors → Add custom connector**. Give it the name **StudioMeyer RAG** and paste the URL.
+Add the URL above as a remote MCP connector in your AI app.
 
 Sign in with Google, Discord or email. You can open the magic link or enter the eight-digit code in the original window. Choose **Free**, **Pro** or **Team**. If you have an invitation, join the shared archive. Check the archive and permissions shown before you approve access.
+
+### Claude Desktop / Cowork
+
+In Settings, open Connectors and add a custom connector named StudioMeyer RAG with the server URL.
 
 ### Claude Code
 
@@ -47,6 +51,16 @@ codex mcp login studiomeyer-rag
 ### Cursor and VS Code
 
 Merge the server entry from the [Cursor config](examples/cursor.json) into `.cursor/mcp.json` or from the [VS Code config](examples/vscode.json) into `.vscode/mcp.json`. Keep your existing servers. Sign in through the browser when the client prompts you.
+
+### Grok Bot
+
+Send this prompt and open the sign-in card in the chat.
+
+> Set up StudioMeyer RAG for me at https://rag.studiomeyer.io/mcp. After I sign in, read the rag_guide guide.
+
+### ChatGPT
+
+Your workspace needs permission to add custom MCP servers. On the web, open Plugins, add a custom MCP server and enter the server URL. Choose OAuth, sign in and check which tools are available.
 
 ## Try it in a chat
 
@@ -132,6 +146,8 @@ For comparisons, check the requested property in both originals. A payment deadl
 
 - [Read edition 1.11 on GitHub](whitepaper/whitepaper-1.11-de.md) · [PDF of this edition](https://github.com/studiomeyer-io/studiomeyer-rag/releases/download/whitepaper-1.11/StudioMeyer-Dokumentenarchiv-Whitepaper-1.11.pdf)
 - [Latest PDF](https://studiomeyer.io/whitepapers/rag.pdf) · [Markdown](https://studiomeyer.io/whitepapers/rag.md) · [Test data](https://studiomeyer.io/whitepapers/rag.zip) · [SHA-256](https://studiomeyer.io/whitepapers/rag.zip.sha256)
+
+Previous editions (1.5 through 1.10) are archived at their original URLs. See the [whitepaper archive](whitepaper/README.md).
 
 ## About this repository
 
