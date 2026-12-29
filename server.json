@@ -14,5 +14,14 @@
       "type": "streamable-http",
       "url": "https://rag.studiomeyer.io/mcp"
     }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/studiomeyer-io/studiomeyer-rag/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ]
 }

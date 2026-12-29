@@ -1,8 +1,10 @@
+<img src="assets/icon-512.png" alt="StudioMeyer RAG" width="72" />
+
 # StudioMeyer RAG
 
 [Deutsch](README.de.md) · [Connect your archive](https://studiomeyer.io/en/services/rag) · [Setup guide in German](https://rag.studiomeyer.io/docs) · [Whitepaper](#whitepaper) · [Examples](examples/README.md)
 
-Ask your AI assistant which clause changed between two versions of a contract. StudioMeyer RAG searches your documents and returns the original passages. You can open each passage in the version it came from and check the page in the PDF.
+Ask your AI assistant which clause changed between two versions of a contract. StudioMeyer RAG searches your documents and returns the original passages. You can open each passage in the version it came from and check the page in the PDF. StudioMeyer RAG is a separate StudioMeyer product for document search. It works alongside StudioMeyer Memory.
 
 **Hosted MCP server** · Streamable HTTP · Free for 10 active documents · No credit card required
 
@@ -104,11 +106,11 @@ Your role, the permissions you grant and the plan determine which tools appear. 
 
 ## Plans
 
-| Plan | Monthly price | Active documents | Included |
-| --- | ---: | ---: | --- |
-| Free | €0 | 10 | Full-text search and citations |
-| Pro | €9 | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search |
-| Team | €19 | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, shared archive with roles |
+| Plan | Active documents | Included |
+| --- | ---: | --- |
+| Free | 10 | Full-text search and citations |
+| Pro | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search |
+| Team | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, shared archive with roles |
 
 [Current pricing and plan details](https://studiomeyer.io/en/services/rag). Paid plans are monthly. Each archive starts with full-text search. Free uses full-text search throughout.
 
@@ -155,4 +157,6 @@ This is the public connector guide for the hosted service. It contains documenta
 
 [MCP Registry manifest](server.json) · [Glama metadata](glama.json) · [Product facts](product-manifest.json) · [Release notes](CHANGELOG.md) · [Related connectors](ECOSYSTEM.md) · [Security](SECURITY.md)
 
-[StudioMeyer](https://studiomeyer.io) builds AI tools in Palma de Mallorca. The [MIT license](LICENSE) covers this connector guide, configuration examples and documentation tooling. The hosted service and whitepaper are outside its scope.
+StudioMeyer · A brain for your AI · [studiomeyer.io](https://studiomeyer.io)
+
+The [MIT license](LICENSE) covers this connector guide, configuration examples and documentation tooling. The hosted service and whitepaper are outside its scope.

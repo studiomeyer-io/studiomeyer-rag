@@ -1,8 +1,10 @@
+<img src="assets/icon-512.png" alt="StudioMeyer RAG" width="72" />
+
 # StudioMeyer RAG
 
 [English](README.md) · [Archiv verbinden](https://studiomeyer.io/de/services/rag) · [Einrichtung](https://rag.studiomeyer.io/docs) · [Whitepaper](#whitepaper) · [Beispiele](examples/README.md)
 
-Frage deinen KI-Assistenten, welche Klausel sich zwischen zwei Vertragsfassungen geändert hat. StudioMeyer RAG durchsucht deine Dokumente, liefert die Originalpassagen und zeigt dir die jeweilige Version und bei PDFs die Seite der Fundstelle.
+Frage deinen KI-Assistenten, welche Klausel sich zwischen zwei Vertragsfassungen geändert hat. StudioMeyer RAG durchsucht deine Dokumente, liefert die Originalpassagen und zeigt dir die jeweilige Version und bei PDFs die Seite der Fundstelle. StudioMeyer RAG ist ein eigenes StudioMeyer-Produkt für die Dokumentensuche und lässt sich zusammen mit StudioMeyer Memory nutzen.
 
 Der gehostete MCP-Server unterstützt Streamable HTTP. Mit Free stehen zehn aktive Dokumente zur Verfügung.
 
@@ -103,3 +105,7 @@ Version 1.11 beschreibt auf Seite 4 die Trennung der Archive. Die Suchmessungen 
 [StudioMeyer](https://studiomeyer.io) betreibt den gehosteten Dienst. Die [MIT-Lizenz](LICENSE) gilt für die Connector-Dokumentation, Konfigurationsbeispiele und Doku-Werkzeuge. Der gehostete Dienst und das Whitepaper liegen außerhalb dieses Lizenzumfangs.
 
 [Produktdaten](product-manifest.json) · [MCP-Registry](server.json) · [Änderungen](CHANGELOG.md) · [Weitere Connectoren](ECOSYSTEM.md) · [Sicherheit melden](SECURITY.md)
+
+---
+
+StudioMeyer · Ein Gehirn für deine KI · [studiomeyer.io](https://studiomeyer.io)
