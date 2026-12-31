@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "StudioMeyer RAG",
-  "serverVersion": "0.7.0",
+  "serverVersion": "0.8.0",
   "registryName": "io.studiomeyer/rag",
   "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
   "website": "https://studiomeyer.io/en/services/rag",

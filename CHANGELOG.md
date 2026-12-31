@@ -1,5 +1,12 @@
 # StudioMeyer RAG connector
 
+## 0.8.0 (2026-12-31)
+
+- Errors say what went wrong and which argument to correct.
+- The sign-in pages have the StudioMeyer design.
+- On results with images only, more questions get a note when no image supports the subject. The note can be wrong, so check the original.
+- Tools, plans and permissions stay as they are.
+
 ## 0.7.0 (2026-12-30)
 
 - Upload PowerPoint (PPTX) and Excel (XLSX) files of up to 20 MiB. Citations name the slide, or the sheet and its cell range. Speaker notes stay out unless you set `includeNotes` in `begin_upload`.
