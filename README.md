@@ -6,7 +6,7 @@
 
 Ask your AI assistant which clause changed between two versions of a contract. StudioMeyer RAG searches your documents and returns the original passages. You can open each passage in the version it came from and check the page in the PDF. StudioMeyer RAG is a separate StudioMeyer product for document search. It works alongside StudioMeyer Memory.
 
-**Hosted MCP server** · Streamable HTTP · Free for 10 active documents · No credit card required
+**Hosted MCP server** · Streamable HTTP · Free for 50 active documents · No credit card required
 
 ```text
 https://rag.studiomeyer.io/mcp
@@ -108,7 +108,7 @@ Your role, the permissions you grant and the plan determine which tools appear. 
 
 | Plan | Active documents | Included |
 | --- | ---: | --- |
-| Free | 10 | Full-text search and citations |
+| Free | 50 | Full-text search and citations |
 | Pro | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search |
 | Team | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, shared archive with roles |
 

@@ -50,7 +50,7 @@
     {
       "name": "Free",
       "monthlyEur": 0,
-      "activeDocuments": 10,
+      "activeDocuments": 50,
       "pdfOcr": false,
       "optionalSemanticSearch": false,
       "sharedArchive": false
