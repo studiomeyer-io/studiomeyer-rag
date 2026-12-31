@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "StudioMeyer RAG",
-  "serverVersion": "0.6.0",
+  "serverVersion": "0.7.0",
   "registryName": "io.studiomeyer/rag",
   "description": "Search text, PDFs and images. Cite the exact passage, document version and PDF page. Free plan.",
   "website": "https://studiomeyer.io/en/services/rag",
@@ -50,6 +50,7 @@
     {
       "name": "Free",
       "monthlyEur": 0,
+      "yearlyEur": 0,
       "activeDocuments": 50,
       "pdfOcr": false,
       "optionalSemanticSearch": false,
@@ -57,19 +58,34 @@
     },
     {
       "name": "Pro",
-      "monthlyEur": 9,
+      "monthlyEur": 19,
+      "yearlyEur": 179.88,
       "activeDocuments": 1500,
+      "aiCallsPerMonth": 2000,
       "pdfOcr": true,
       "optionalSemanticSearch": true,
       "sharedArchive": false
     },
     {
-      "name": "Team",
-      "monthlyEur": 19,
-      "activeDocuments": 1500,
+      "name": "Max",
+      "monthlyEur": 49,
+      "yearlyEur": 420,
+      "activeDocuments": 5000,
+      "aiCallsPerMonth": 6000,
       "pdfOcr": true,
       "optionalSemanticSearch": true,
-      "sharedArchive": true
+      "sharedArchive": true,
+      "additionalPeople": 3
+    },
+    {
+      "name": "Team",
+      "monthlyEur": null,
+      "availability": "on request"
+    },
+    {
+      "name": "Custom",
+      "monthlyEur": null,
+      "availability": "on request"
     }
   ],
   "whitepaper": {
