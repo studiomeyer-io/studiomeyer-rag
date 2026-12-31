@@ -6,7 +6,7 @@
 
 Frage deinen KI-Assistenten, welche Klausel sich zwischen zwei Vertragsfassungen geändert hat. StudioMeyer RAG durchsucht deine Dokumente, liefert die Originalpassagen und zeigt dir die jeweilige Version und bei PDFs die Seite der Fundstelle. StudioMeyer RAG ist ein eigenes StudioMeyer-Produkt für die Dokumentensuche und lässt sich zusammen mit StudioMeyer Memory nutzen.
 
-Der gehostete MCP-Server unterstützt Streamable HTTP. Mit Free stehen zehn aktive Dokumente zur Verfügung.
+Der gehostete MCP-Server unterstützt Streamable HTTP. Mit Free stehen 50 aktive Dokumente zur Verfügung.
 
 ```text
 https://rag.studiomeyer.io/mcp
@@ -60,11 +60,11 @@ Die KI findet passende Stellen mit `search` und ruft sie mit `fetch` und der `pa
 ## Funktionen und Berechtigungen
 
 - Texte speichern und frühere Fassungen für Zitate behalten.
-- PDF, PNG, JPEG oder WebP mit bis zu 20 MiB hochladen, sofern dein Client Dateiübertragungen unterstützt.
+- PDF, PowerPoint (PPTX), Excel (XLSX), PNG, JPEG oder WebP mit bis zu 20 MiB hochladen, sofern dein Client Dateiübertragungen unterstützt.
 - Das Archiv durchsuchen und Originalpassagen, Gliederung und PDF-Seiten prüfen.
 - Indexierung und Speicherverbrauch kontrollieren. Archivieren gibt einen aktiven Dokumentplatz frei, die früheren Fassungen belegen weiterhin Speicher.
 
-Rufe `rag_guide` mit `{"topic":"quickstart","language":"de"}` auf. Das Thema `tools` zeigt die Werkzeuge für deine Verbindung. Mit Leserechten stehen zehn Werkzeuge zur Verfügung. Mit allen Berechtigungen sind es 17 bei Free und 18 bei Pro und Team.
+Rufe `rag_guide` mit `{"topic":"quickstart","language":"de"}` auf. Das Thema `tools` zeigt die Werkzeuge für deine Verbindung. Mit Leserechten stehen zehn Werkzeuge zur Verfügung. Mit allen Berechtigungen sind es 17 bei Free und 18 bei Pro und Max.
 
 | Berechtigung | Werkzeuge |
 | --- | --- |
@@ -72,13 +72,13 @@ Rufe `rag_guide` mit `{"topic":"quickstart","language":"de"}` auf. Das Thema `to
 | `documents:write` | `save_report`, `revise_report`, `archive_document`, `cancel_ocr`, `request_ocr` |
 | `uploads:write` + `documents:write` | `begin_upload`, `complete_upload`, `abort_upload` |
 
-Die PDF-Texterkennung mit `request_ocr` setzt Pro oder Team voraus. Für Uploads brauchst du beide Schreibberechtigungen. [Tarife und Leistungsumfang](https://studiomeyer.io/de/services/rag)
+Die PDF-Texterkennung mit `request_ocr` setzt Pro oder Max voraus. Für Uploads brauchst du beide Schreibberechtigungen. Max bietet Platz für 5.000 aktive Dokumente und drei weitere Personen, Team und Custom gibt es auf Anfrage. [Tarife und Leistungsumfang](https://studiomeyer.io/de/services/rag)
 
 ## Was mit deinen Dokumenten passiert
 
-Neue Free-, Pro- und Team-Archive teilen sich Dienst und PostgreSQL-Datenbank. Row Level Security trennt die Daten der Archive. Jedes Archiv hat eigene Schlüssel und ein eigenes Verzeichnis für Originaldateien. Bestehende dedizierte Installationen bleiben bestehen. Custom umfasst einen eigenen Container, eine eigene Datenbank und einen eigenen Speicher. Der Hosting-Standort wird vereinbart.
+Neue Free-, Pro- und Max-Archive teilen sich Dienst und PostgreSQL-Datenbank. Row Level Security trennt die Daten der Archive. Jedes Archiv hat eigene Schlüssel und ein eigenes Verzeichnis für Originaldateien. Bestehende dedizierte Installationen bleiben bestehen. Custom umfasst einen eigenen Container, eine eigene Datenbank und einen eigenen Speicher. Der Hosting-Standort wird vereinbart.
 
-Volltextsuche und Texterkennung laufen auf dem Archivserver. Mit Pro und Team kann der Archivinhaber die semantische Suche im [RAG-Portal](https://rag.studiomeyer.io/) aktivieren. Dann werden Texte und Suchanfragen über OpenRouter an DeepInfra gesendet, um Qwen-Embeddings zu berechnen. Reranking und Bildbeschreibungen brauchen eine gesonderte Zustimmung. Dein KI-Assistent erhält die Passagen, die er abruft.
+Volltextsuche und Texterkennung laufen auf dem Archivserver. Mit Pro und Max kann der Archivinhaber die semantische Suche im [RAG-Portal](https://rag.studiomeyer.io/) aktivieren. Dann werden Texte und Suchanfragen über OpenRouter an DeepInfra gesendet, um Qwen-Embeddings zu berechnen. Reranking und Bildbeschreibungen brauchen eine gesonderte Zustimmung. Dein KI-Assistent erhält die Passagen, die er abruft.
 
 Die Prüfsumme `originalSha256` aus `document_pages` hilft, ein PDF-Original zu kontrollieren. `textHash` bezieht sich auf den extrahierten Text. Bei Bildern werden Metadaten vor der Speicherung entfernt.
 

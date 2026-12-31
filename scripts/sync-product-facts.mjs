@@ -8,9 +8,11 @@ const read = path => readFileSync(new URL(path, root), 'utf8')
 const json = value => JSON.stringify(value, null, 2) + '\n'
 const check = process.argv.includes('--check')
 const facts = JSON.parse(read('product-manifest.json'))
-const { connection, plans, tools, whitepaper } = facts
+const { connection, tools, whitepaper } = facts
+const plans = facts.plans.filter(plan => plan.availability !== 'on request')
 const { endpoint, guide } = connection
 const serverName = 'studiomeyer-rag'
+const iconUrl = 'https://raw.githubusercontent.com/studiomeyer-io/studiomeyer-rag/main/assets/icon-512.png'
 
 assert.equal(facts.schemaVersion, 1)
 assert.equal(facts.registryName, 'io.studiomeyer/rag')
@@ -19,7 +21,8 @@ assert.equal(endpoint, 'https://rag.studiomeyer.io/mcp')
 assert.equal(connection.transport, 'streamable-http')
 assert.equal(facts.currency, 'EUR')
 assert.equal(facts.billingInterval, 'month')
-assert.deepEqual(plans.map(p => p.name), ['Free', 'Pro', 'Team'])
+assert.deepEqual(plans.map(p => p.name), ['Free', 'Pro', 'Max'])
+assert.deepEqual(facts.plans.filter(p => !plans.includes(p)).map(p => p.name), ['Team', 'Custom'])
 assert.equal(plans[0].monthlyEur, 0)
 assert.deepEqual(facts.additionalRequirements, { 'uploads:write': ['documents:write'] })
 assert.deepEqual(Object.keys(tools), ['documents:read', 'documents:write', 'uploads:write'])
@@ -37,14 +40,15 @@ assert.equal(createHash('sha256').update(paper).digest('hex'), whitepaper.markdo
 const format = value => value.toLocaleString('en-US')
 const code = value => '`' + value + '`'
 const priceTable = [
-  '| Plan | Monthly price | Active documents | Included |',
-  '| --- | ---: | ---: | --- |',
+  '| Plan | Active documents | Included |',
+  '| --- | ---: | --- |',
   ...plans.map(plan => {
     const features = ['Full-text search and citations']
     if (plan.pdfOcr) features.push('PDF text recognition')
     if (plan.optionalSemanticSearch) features.push('optional semantic search')
-    if (plan.sharedArchive) features.push('shared archive with roles')
-    return '| ' + [plan.name, '€' + plan.monthlyEur, format(plan.activeDocuments), features.join(', ')].join(' | ') + ' |'
+    if (plan.aiCallsPerMonth) features.push(format(plan.aiCallsPerMonth) + ' AI calls per month')
+    if (plan.sharedArchive) features.push('shared archive with roles for up to ' + plan.additionalPeople + ' more people')
+    return '| ' + [plan.name, format(plan.activeDocuments), features.join(', ')].join(' | ') + ' |'
   })
 ].join('\n')
 
@@ -82,7 +86,8 @@ const outputs = new Map([
     version: facts.serverVersion,
     repository: { url: facts.repository, source: 'github' },
     websiteUrl: facts.website,
-    remotes: [{ type: connection.transport, url: endpoint }]
+    remotes: [{ type: connection.transport, url: endpoint }],
+    icons: [{ src: iconUrl, mimeType: 'image/png', sizes: ['512x512'] }]
   })],
   ['examples/cursor.json', json({ mcpServers: { [serverName]: { url: endpoint } } })],
   ['examples/vscode.json', json({ servers: { [serverName]: { type: 'http', url: endpoint } } })]

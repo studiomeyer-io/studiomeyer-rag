@@ -29,7 +29,7 @@ Website: [English](https://studiomeyer.io/en/services/rag) · [Deutsch](https://
 
 Add the URL above as a remote MCP connector in your AI app.
 
-Sign in with Google, Discord or email. You can open the magic link or enter the eight-digit code in the original window. Choose **Free**, **Pro** or **Team**. If you have an invitation, join the shared archive. Check the archive and permissions shown before you approve access.
+Sign in with Google, Discord or email. You can open the magic link or enter the eight-digit code in the original window. Choose **Free**, **Pro** or **Max**. If you have an invitation, join the shared archive. Check the archive and permissions shown before you approve access.
 
 ### Claude Desktop / Cowork
 
@@ -83,13 +83,13 @@ The assistant calls `search` to find candidates and `fetch` with a `passageId` t
 ## What the connector can do
 
 - Save text and keep earlier revisions available for citations.
-- Upload a PDF, PNG, JPEG or WebP of up to 20 MiB through a client that supports file transfer.
+- Upload a PDF, PowerPoint (PPTX), Excel (XLSX), PNG, JPEG or WebP file of up to 20 MiB through a client that supports file transfer.
 - Search text and inspect the original passage, document outline and PDF page coverage.
 - Check indexing and storage usage. Archive a document to free an active slot. Its versions still use storage. Restoring it requires an available slot.
 
 Call `rag_guide` with `{"topic":"quickstart","language":"en"}` for help. The guide supports English, German and Spanish. Use the topic `tools` for the list available to your connection.
 
-Read-only access gives you 10 tools on every plan. With all permissions, Free offers 17 tools and Pro or Team offers 18.
+Read-only access gives you 10 tools on every plan. With all permissions, Free offers 17 tools and Pro or Max offers 18.
 
 <details>
 <summary>Tools and permissions · up to 18 tools</summary>
@@ -100,7 +100,7 @@ Read-only access gives you 10 tools on every plan. With all permissions, Free of
 | `documents:write` | `save_report`, `revise_report`, `archive_document`, `cancel_ocr`, `request_ocr` |
 | `uploads:write` + `documents:write` | `begin_upload`, `complete_upload`, `abort_upload` |
 
-Your role, the permissions you grant and the plan determine which tools appear. Starting PDF text recognition with `request_ocr` requires Pro or Team. Uploading files requires both write permissions.
+Your role, the permissions you grant and the plan determine which tools appear. Starting PDF text recognition with `request_ocr` requires Pro or Max. Uploading files requires both write permissions.
 
 </details>
 
@@ -109,18 +109,18 @@ Your role, the permissions you grant and the plan determine which tools appear. 
 | Plan | Active documents | Included |
 | --- | ---: | --- |
 | Free | 50 | Full-text search and citations |
-| Pro | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search |
-| Team | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, shared archive with roles |
+| Pro | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, 2,000 AI calls per month |
+| Max | 5,000 | Full-text search and citations, PDF text recognition, optional semantic search, 6,000 AI calls per month, shared archive with roles for up to 3 more people |
 
-[Current pricing and plan details](https://studiomeyer.io/en/services/rag). Paid plans are monthly. Each archive starts with full-text search. Free uses full-text search throughout.
+[Current pricing and plan details](https://studiomeyer.io/en/services/rag). You can pay for Pro and Max monthly or yearly. Team and Custom are available on request. Each archive starts with full-text search. Free uses full-text search throughout.
 
 ## What happens to your documents
 
-New Free, Pro and Team archives share one service and one PostgreSQL database. PostgreSQL enforces Row Level Security to keep each archive’s rows separate. Each archive has its own keys and its own folder for originals. Consent, search services and usage limits apply separately to each archive.
+New Free, Pro and Max archives share one service and one PostgreSQL database. PostgreSQL enforces Row Level Security to keep each archive’s rows separate. Each archive has its own keys and its own folder for originals. Consent, search services and usage limits apply separately to each archive.
 
 Existing dedicated installations stay in place. With Custom, a company gets its own container, database and storage. StudioMeyer and the company agree on the hosting location. All installations use the same codebase.
 
-Full-text search and text recognition run on the archive server. In Pro and Team, an archive owner can enable semantic search in [StudioMeyer RAG](https://rag.studiomeyer.io/) under **Suchdienste verwalten**. The chat model you use does not change this setting.
+Full-text search and text recognition run on the archive server. In Pro and Max, an archive owner can enable semantic search in [StudioMeyer RAG](https://rag.studiomeyer.io/) under **Suchdienste verwalten**. The chat model you use does not change this setting.
 
 - **Semantic search** sends document text and queries through OpenRouter to DeepInfra to compute Qwen embeddings.
 - **Reranking** needs a separate opt-in. The search query and selected passages go through OpenRouter for reordering.
