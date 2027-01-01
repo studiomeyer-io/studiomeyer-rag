@@ -110,7 +110,7 @@ Your role, the permissions you grant and the plan determine which tools appear. 
 | --- | ---: | --- |
 | Free | 50 | Full-text search and citations |
 | Pro | 1,500 | Full-text search and citations, PDF text recognition, optional semantic search, 2,000 AI calls per month |
-| Max | 5,000 | Full-text search and citations, PDF text recognition, optional semantic search, 6,000 AI calls per month, shared archive with roles for up to 3 more people |
+| Max | 5,000 | Full-text search and citations, PDF text recognition, optional semantic search, 6,000 AI calls per month, shared archive with roles for up to 4 more people |
 
 [Current pricing and plan details](https://studiomeyer.io/en/services/rag). You can pay for Pro and Max monthly or yearly. Team and Custom are available on request. Each archive starts with full-text search. Free uses full-text search throughout.
 
