@@ -72,7 +72,7 @@ Rufe `rag_guide` mit `{"topic":"quickstart","language":"de"}` auf. Das Thema `to
 | `documents:write` | `save_report`, `revise_report`, `archive_document`, `cancel_ocr`, `request_ocr` |
 | `uploads:write` + `documents:write` | `begin_upload`, `complete_upload`, `abort_upload` |
 
-Die PDF-Texterkennung mit `request_ocr` setzt Pro oder Max voraus. Für Uploads brauchst du beide Schreibberechtigungen. Max bietet Platz für 5.000 aktive Dokumente und drei weitere Personen, Team und Custom gibt es auf Anfrage. [Tarife und Leistungsumfang](https://studiomeyer.io/de/services/rag)
+Die PDF-Texterkennung mit `request_ocr` setzt Pro oder Max voraus. Für Uploads brauchst du beide Schreibberechtigungen. Max bietet Platz für 5.000 aktive Dokumente und vier weitere Personen, Team und Custom gibt es auf Anfrage. [Tarife und Leistungsumfang](https://studiomeyer.io/de/services/rag)
 
 ## Was mit deinen Dokumenten passiert
 

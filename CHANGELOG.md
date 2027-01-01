@@ -10,7 +10,7 @@
 ## 0.7.0 (2026-12-30)
 
 - Upload PowerPoint (PPTX) and Excel (XLSX) files of up to 20 MiB. Citations name the slide, or the sheet and its cell range. Speaker notes stay out unless you set `includeNotes` in `begin_upload`.
-- New subscriptions: Free with 50 active documents, Pro with 1,500 and Max with 5,000 for the owner and up to three more people. Team and Custom are available on request. Existing contracts stay as they are.
+- New subscriptions: Free with 50 active documents, Pro with 1,500 and Max with 5,000 for the owner and up to four more people. Team and Custom are available on request. Existing contracts stay as they are.
 
 ## 0.6.0 (2026-12-21)
 
